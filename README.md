@@ -32,6 +32,7 @@ flowchart TD
 ---
 
 ## 1. Tài liệu trong kho
+- **[CAI_WIN11_TU_SSD_KHONG_CAN_USB.md](./CAI_WIN11_TU_SSD_KHONG_CAN_USB.md)** *(Nổi bật)* — **Hướng dẫn cài Windows 11 trực tiếp từ phân vùng SSD/NVMe (không cần USB, không Ventoy)** áp dụng cho mọi máy Linux UEFI + GPT (`wimlib-imagex split` + FAT32 `0700` + GRUB `chainloader`).
 - **[TROUBLESHOOTING_KNOWLEDGE_BASE.md](./TROUBLESHOOTING_KNOWLEDGE_BASE.md)** — **Bách khoa 12 nhóm lỗi thực tế** (triệu chứng → cơ chế kỹ thuật → lệnh pháp y kiểm chứng → cách sửa dứt điểm).
 - **[SOP_CAI_WIN11_DUALBOOT_HUANANZHI.md](./SOP_CAI_WIN11_DUALBOOT_HUANANZHI.md)** — **Quy trình thực hành chuẩn 4 giai đoạn** đã kiểm chứng thực tế 100% (từ cài không cần USB bằng NVMe, vá BCD/Registry trong WinPE, chỉnh BIOS AMI, đến hoàn thiện hậu kỳ GRUB Dual-Boot).
 
