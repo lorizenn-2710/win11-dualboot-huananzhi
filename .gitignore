@@ -1,0 +1,4 @@
+local_backups/
+*.bak
+*.log
+*.tmp
