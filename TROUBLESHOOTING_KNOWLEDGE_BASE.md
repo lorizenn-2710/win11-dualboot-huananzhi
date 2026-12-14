@@ -199,6 +199,9 @@ reged -x /run/media/phuc/*/Windows/System32/config/SYSTEM '\\' 'ControlSet001\Co
 3. **Đồng hồ Windows và Ubuntu lệch nhau đúng 7 tiếng**:
    - *Nguyên nhân*: Linux lưu giờ **UTC** vào BIOS RTC còn Windows lưu **Local Time (UTC+7)**.
    - *Sửa*: Trong Windows CMD Admin chạy `reg add "HKLM\SYSTEM\CurrentControlSet\Control\TimeZoneInformation" /v RealTimeIsUniversal /t REG_DWORD /d 1 /f` (đã gộp sẵn trong `FIX_SAU_KHI_CAI_WIN11.bat`).
+4. **Vào màn hình đen GRUB nhưng không thấy dòng chữ `"Windows 11"`**:
+   - *Giải thích*: Trên chuẩn UEFI, `os-prober` luôn đặt tên mục khởi động Windows là **`Windows Boot Manager (on /dev/nvme0n1p1)`** (thường nằm ngay dưới các dòng `Ubuntu` và `Memory test`). **Đó chính là Windows 11** — dùng phím mũi tên xuống chọn dòng đó rồi nhấn **Enter**.
+   - *(Mẹo làm gọn menu GRUB)*: Nếu muốn ẩn 2 dòng `Memory test (mt86+x64)` cho gọn, chạy `sudo chmod -x /etc/grub.d/20_memtest86+ && sudo update-grub`.
 
 ---
 
